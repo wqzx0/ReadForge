@@ -21,7 +21,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL Vite prints. The app runs in the browser with no server API, account or API key. The stack includes React, strict TypeScript, Vite, Tailwind CSS, CodeMirror, Lucide, Markdown-it and DOMPurify.
+Open the URL Vite prints. The app runs in the browser with no server API, account or API key.
 
 ## Usage
 
@@ -50,7 +50,7 @@ npm run build
 npm run preview
 ```
 
-The build produces a static `dist/` directory using relative URLs. To publish on GitHub Pages, push the repository to GitHub and select **Settings → Pages → Source → GitHub Actions**. The [deployment workflow](.github/workflows/pages.yml) runs tests, builds the site and publishes it only when you select **Actions → Build and deploy ReadForge → Run workflow**.
+The build produces a static `dist/` directory using relative URLs. To publish on GitHub Pages, select **Settings → Pages → Source → GitHub Actions**. The [deployment workflow](.github/workflows/pages.yml) runs tests, builds the site and publishes it only when you select **Actions → Build and deploy ReadForge → Run workflow**.
 
 ## Contributing
 
