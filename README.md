@@ -21,7 +21,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL Vite prints. The app runs in the browser with no server API, account or API key.
+Open the URL Vite prints. The app runs in the browser with no server API, account or API key. The stack includes React, strict TypeScript, Vite, Tailwind CSS, CodeMirror, Lucide, Markdown-it and DOMPurify.
 
 ## Usage
 
@@ -42,6 +42,16 @@ Projects and theme preferences are stored in localStorage for the current browse
 
 Markdown is processed locally. The preview loads HTTPS images and Shields.io badges from their hosts, which receive image requests. Relative image paths remain in the Markdown and display their alternative text in the preview. Commit those assets alongside the README. GitHub may render some formatting differently.
 
-## License
+## Testing and deployment
 
-[MIT](LICENSE) · [Contributing](CONTRIBUTING.md)
+```sh
+npm test
+npm run build
+npm run preview
+```
+
+The build produces a static `dist/` directory using relative URLs. To publish on GitHub Pages, push the repository to GitHub and select **Settings → Pages → Source → GitHub Actions**. The [deployment workflow](.github/workflows/pages.yml) runs tests, builds the site and publishes it on pushes to `main` or manual runs.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow. ReadForge is licensed under the [MIT License](LICENSE).
