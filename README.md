@@ -50,8 +50,6 @@ npm run build
 npm run preview
 ```
 
-The build produces a static `dist/` directory using relative URLs. To publish on GitHub Pages, push the repository to GitHub and select **Settings → Pages → Source → GitHub Actions**. The [deployment workflow](.github/workflows/pages.yml) runs tests, builds the site and publishes it on pushes to `main` or manual runs.
-
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow. ReadForge is licensed under the [MIT License](LICENSE).
