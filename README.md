@@ -42,16 +42,6 @@ Projects and theme preferences are stored in localStorage for the current browse
 
 Markdown is processed locally. The preview loads HTTPS images and Shields.io badges from their hosts, which receive image requests. Relative image paths remain in the Markdown and display their alternative text in the preview. Commit those assets alongside the README. GitHub may render some formatting differently.
 
-## Testing and deployment
+## License
 
-```sh
-npm test
-npm run build
-npm run preview
-```
-
-The build produces a static `dist/` directory using relative URLs. To publish on GitHub Pages, select **Settings → Pages → Source → GitHub Actions**. The [deployment workflow](.github/workflows/pages.yml) runs tests, builds the site and publishes it only when you select **Actions → Build and deploy ReadForge → Run workflow**.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow. ReadForge is licensed under the [MIT License](LICENSE).
+[MIT](LICENSE) · [Contributing](CONTRIBUTING.md)
