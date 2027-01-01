@@ -109,9 +109,11 @@ svg { flex-shrink: 0; width: 16px; height: 16px; stroke-width: 1.8; }
 .format { padding: 6px 12px; border-bottom: 1px solid var(--line); }
 .format .icon { width: 32px; }
 .preview .source, .editor.panes .result { display: none; }
+.editor > div { height: 100%; min-height: 0; }
 .editor .cm-editor { background: var(--side); color: var(--code); }
+.editor .cm-editor, .editor .cm-editor .cm-scroller { min-height: 0; }
 .editor .cm-editor.cm-focused { outline: none; }
-.editor .cm-editor .cm-scroller { font: 13px/1.82 var(--mono); }
+.editor .cm-editor .cm-scroller { font: 13px/1.82 var(--mono); overscroll-behavior: contain; }
 .editor .cm-editor .cm-gutters { background: var(--side); border: none; color: var(--dim); padding-left: 9px; }
 .editor .cm-editor .cm-lineNumbers .cm-gutterElement { min-width: 26px; padding-right: 8px; }
 .editor .cm-editor .cm-content { padding: 16px 10px 36px 6px; }
