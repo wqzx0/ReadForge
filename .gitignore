@@ -6,19 +6,4 @@ dist/
 coverage/
 .vscode/
 .DS_Store
-
-# Local configuration and credentials
-.env
-.env.*
-!.env.example
-.npmrc
-*.pem
-*.key
-*.p12
-*.pfx
-*.jks
-*.keystore
-*.sqlite*
-*.db
-.idea/
-Thumbs.db
+.php-preview-router.php
